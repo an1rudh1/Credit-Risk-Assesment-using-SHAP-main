@@ -1,0 +1,51 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+
+# Model files (uncomment if models are large)
+# *.pkl
+# *.joblib
+# *.h5
+# *.pt
+# *.pth
+
+# Dataset files (uncomment if datasets are large or private)
+# data/
+# datasets/
+# *.csv
+# *.xlsx
+
+# Generated outputs
+outputs/
+results/
